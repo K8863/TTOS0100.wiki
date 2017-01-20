@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * K8863 / niia
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
