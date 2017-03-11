@@ -33,7 +33,7 @@ Ensimmäisen vuoden ohjelmistotekniikkaopiskelija Niia Neuvonen, K8863.
 
 ## Asiakastarina
 
-Lyhyt kuvaus miten palvelun tulee toimia.
+Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen. Hän saa sähköpostiinsa ilmoituksen, kun arvioijat ovat lukeneet opinnäytetyön. Opiskelija palaa arviointisovellukseen ja lukee arvioijien jättämät kommentit ja parannusehdotukset. Hän tekee työhönsä tarvittavat muutokset ja palauttaa päivitetyn version arviointisovellukseen. Hän saa sähköpostiinsa ilmoituksen, kun valmis opinnäytetyö on arvioitu.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
