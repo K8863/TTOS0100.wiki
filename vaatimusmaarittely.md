@@ -21,7 +21,7 @@
 
 ### Palvelukuvaus
 
-Asiakas haluaa nykyistä paremman työkalun opiskelijoiden opinnäytetöiden arviointiin. Arviointiprosessin tulisi ideaalisesti olla mahdollisimman automatisoitu ja yksinkertainen.
+Asiakas haluaa nykyistä paremman työkalun opiskelijoiden opinnäytetöiden arviointiin. Tällä hetkellä manuaalinen ja työläs arviointiprosessi voisi ideaalisesti olla hyvinkin automatisoitu ja yksinkertainen.
 
 ### Vaatimusmäärittelytyön tilaaja
 
