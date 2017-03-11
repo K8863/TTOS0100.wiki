@@ -66,7 +66,7 @@ Tämä kierros käydään läpi niin monta kertaa, kunnes opinnäytetyössä ei 
 Kuva.
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
@@ -121,12 +121,9 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
+| TT001 | Yhteyden tulee olla salattu | 
+| TT002 | Vaatimus? | 
+| TT003 | Vaatimus? | 
 
 ### Käytettävyysvaatimukset
 
