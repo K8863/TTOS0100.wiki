@@ -88,7 +88,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+## Palveluun liittyvät toiminnalliset vaatimukset
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
@@ -99,7 +99,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | REQ005 | Vaatimus? | 
 
 
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
 ### Suorituskykyvaatimukset
 
