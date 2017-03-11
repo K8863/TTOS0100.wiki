@@ -19,6 +19,8 @@
 
 ## Johdatus
 
+Tilaaja haluaa nykyistä paremman työkalun opiskelijoiden päättötöiden arviointiin.
+
 ### Palvelukuvaus
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
