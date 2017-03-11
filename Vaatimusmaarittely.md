@@ -61,7 +61,7 @@ Työn valmistuttua opiskelija palauttaa sen arviointipalveluun. Tilaaja, koulutu
 
 Opiskelija saa sähköpostiin ilmoituksen ja käy lukemassa arvioinnit. Hän tekee työhönsä tarvittavat korjaukset arvioijien kommenttien ja parannusehdotusten pohjalta, ja palauttaa työn päivitetyn version arviointipalveluun.
 
-Tämä kierros käydään läpi niin monta kertaa, kunnes opinnäytetyössä ei ole enää korjattavaa. Työn lopullinen versio arvioidaan ja se on siten valmis.
+Tämä kierros käydään läpi niin monta kertaa, kunnes opinnäytetyössä ei ole enää korjattavaa. Työn lopullinen versio arvioidaan ja arviointityökalu laskee sille painotetun keskiarvon. 
 
 Kuva.
 
