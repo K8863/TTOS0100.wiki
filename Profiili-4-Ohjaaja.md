@@ -1,6 +1,6 @@
 # Murray
 
-![](http://www.toimg.net/managed/images/10213499/w482/h298/image.jpg)
+![](https://media.timeout.com/images/132327/617/347/image.jpg)
 
 Murray on 33-vuotias tietotekniikan opettaja. 
 
