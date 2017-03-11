@@ -44,6 +44,7 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
 * Tilaaja
 
 * Koulutusvastaava
+    * [Profiilikuvaus - Koulutusvastaava](https://github.com/K8863/TTOS0100/wiki/Profiili-3---Koulutusvastaava)
 
 * Ohjaajat
 
