@@ -35,16 +35,15 @@ Ensimmäisen vuoden ohjelmistotekniikkaopiskelija Niia Neuvonen, K8863.
 
 Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen. Hän saa sähköpostiinsa ilmoituksen, kun arvioijat ovat lukeneet opinnäytetyön. Opiskelija palaa arviointisovellukseen ja lukee arvioijien jättämät kommentit ja parannusehdotukset. Hän tekee työhönsä tarvittavat muutokset ja palauttaa päivitetyn version arviointisovellukseen. Hän saa sähköpostiinsa ilmoituksen, kun valmis opinnäytetyö on arvioitu.
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Sidosryhmät ja profiilikuvaukset
 
-#### Opiskelijat
-Insinööriopiskelijoita, joilla on opinnäytetyön tekeminen edessä tai vaiheessa. Käyttävät palvelua opinnäytetöiden arvioitavaksi palauttamiseen sekä niiden itse- ja vertaisarviointiin.
+* Opiskelijat, joilla on opinnäytetyön tekeminen edessä tai vaiheessa. Käyttävät palvelua opinnäytetöiden arvioitavaksi palauttamiseen sekä niiden itse- ja vertaisarviointiin.
 
-#### Tilaaja
+* Tilaaja
 
-#### Koulutusvastaava
+* Koulutusvastaava
 
-#### Ohjaajat
+* Ohjaajat
 
 ## Sidosryhmäkuva (Stakeholder map)
 
