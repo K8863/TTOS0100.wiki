@@ -92,11 +92,11 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ001 | Vaatimus? | 
-| REQ002 | Vaatimus? | 
-| REQ003 | Vaatimus? | 
-| REQ004 | Vaatimus? | 
-| REQ005 | Vaatimus? | 
+| TV001 | Vaatimus? | 
+| TV002 | Vaatimus? | 
+| TV003 | Vaatimus? | 
+| TV004 | Vaatimus? | 
+| TV005 | Vaatimus? | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
