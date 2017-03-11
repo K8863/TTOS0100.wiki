@@ -82,8 +82,6 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 | GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
@@ -95,7 +93,6 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
-
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
@@ -166,7 +163,6 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
-
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
@@ -183,8 +179,6 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
-
-
 ## Julkaisun suunnitelma
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
@@ -194,13 +188,11 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
-
 # Palvelun/ohjelmiston arkkitehtuuri 
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
 
@@ -220,7 +212,6 @@ ER-kaavio
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
-
 # Testauksen vaatimukset (Testing requirements)
 
 ### Testattavuus
@@ -233,21 +224,16 @@ ER-kaavio
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 
-
-
 # Tunnistetut riskit ja testikohteet
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
-
-
 
 ### Dokumentit, standardit ja lähteet
 
 qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
 
 *Lähteet*
 
