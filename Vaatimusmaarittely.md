@@ -41,12 +41,12 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
     * [Profiilikuvaus - Jarkko](https://github.com/K8863/TTOS0100/wiki/Profiili-1-Opiskelija)
     * [Profiilikuvaus - Maikku](https://github.com/K8863/TTOS0100/wiki/Profiili-2-Vertainen)
 
-* Tilaaja
+* **Tilaaja**
 
 * **Koulutusvastaava**, joka hyväksyy opinnäytetyön aiheen, määrää työlle ohjaajat ja arvioi työn.
     * [Profiilikuvaus - Taavetti](https://github.com/K8863/TTOS0100/wiki/Profiili-3-Koulutusvastaava)
 
-* Ohjaajat
+* **Ohjaajat**, jotka ohjaavat opinnäytetyön etenemistä ja osallistuvat sen arviointiin.
     * [Profiilikuvaus - Murray](https://github.com/K8863/TTOS0100/wiki/Profiili-4-Ohjaaja)
 
 ## Sidosryhmäkuva (Stakeholder map)
