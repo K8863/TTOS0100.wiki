@@ -47,6 +47,7 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
     * [Profiilikuvaus - Taavetti](https://github.com/K8863/TTOS0100/wiki/Profiili-3-Koulutusvastaava)
 
 * Ohjaajat
+    * [Profiilikuvaus - Murray](https://github.com/K8863/TTOS0100/wiki/Profiili-4-Ohjaaja)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
