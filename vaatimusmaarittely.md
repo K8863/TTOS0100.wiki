@@ -38,6 +38,8 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
 ## Sidosryhmät ja profiilikuvaukset
 
 * Opiskelijat, joilla on opinnäytetyön tekeminen edessä tai vaiheessa. Käyttävät palvelua opinnäytetöiden arvioitavaksi palauttamiseen sekä niiden itse- ja vertaisarviointiin.
+    * [Profiilikuvaus - Jarkko](https://github.com/K8863/TTOS0100/wiki/Profiili-1)
+    * [Profiilikuvaus - Maikku](https://github.com/K8863/TTOS0100/wiki/Profiili-2)
 
 * Tilaaja
 
