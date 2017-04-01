@@ -24,7 +24,7 @@ Asiakas haluaa nykyistä paremman työkalun opiskelijoiden opinnäytetöiden arv
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Jyväskylän ammattikorkeakoulun ICT-instituutin kyberturvallisuuslinjan koulutusvastaava Karo Saharinen. 
+Karo Saharinen. 
 
 ### Vaatimusmäärittelyn toimittaja
 
