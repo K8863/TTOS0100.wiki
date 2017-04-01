@@ -61,7 +61,7 @@ Opiskelija saa sähköpostiin ilmoituksen ja käy lukemassa arvioinnit. Hän tek
 
 Tämä kierros käydään läpi niin monta kertaa, kunnes opinnäytetyössä ei ole enää korjattavaa. Työn lopullinen versio arvioidaan ja arviointityökalu laskee sille painotetun keskiarvon. 
 
-Kuva.
+![](http://i.imgur.com/nwlZUey.png)
 
 ## Yleiset käyttötapaukset
 
