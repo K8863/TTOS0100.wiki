@@ -92,6 +92,12 @@ Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| ET001 | Toimii yleisimmillä Internet-selaimilla | 
+| ET002 | Toimii mobiililaitteilla | 
+| ET003 | HTTPS | 
+
 ### Suorituskykyvaatimukset
 
 | Id | Vaatimuksen kuvaus |
