@@ -37,6 +37,8 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
 
 ## Sidosryhmät ja profiilikuvaukset
 
+![](https://i.imgur.com/CZrwMCS.png)
+
 * **Opiskelijat**, joilla on opinnäytetyön tekeminen edessä tai vaiheessa. Käyttävät palvelua opinnäytetöiden arvioitavaksi palauttamiseen sekä niiden itse- ja vertaisarviointiin.
     * [Profiilikuvaus - Jarkko](https://github.com/K8863/TTOS0100/wiki/Profiili-1-Opiskelija)
     * [Profiilikuvaus - Maikku](https://github.com/K8863/TTOS0100/wiki/Profiili-2-Vertainen)
@@ -49,10 +51,6 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
 
 * **Tilaaja**
     * [Profiilikuvaus - Pertti](https://github.com/K8863/TTOS0100/wiki/Profiili-5-Tilaaja)
-
-## Sidosryhmäkuva (Stakeholder map)
-
-![](https://i.imgur.com/CZrwMCS.png)
 
 ## Asiakaspolku (Customer Journey)
 
