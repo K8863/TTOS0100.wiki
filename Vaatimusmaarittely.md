@@ -63,18 +63,7 @@ Tämä kierros käydään läpi niin monta kertaa, kunnes opinnäytetyössä ei 
 
 Kuva.
 
-
-## Tuotteen yleisiä vaatimuksia ja rajoituksia
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| GENREQ001 | Vaatimus? | 
-| GENREQ002 | Vaatimus? | 
-| GENREQ003 | Vaatimus? |
-| GENREQ004 | Vaatimus? | 
-| GENREQ005 | Vaatimus? | 
-
-## Yleiset käyttötapaukset (General Use Cases)
+## Yleiset käyttötapaukset
 
 Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
 
@@ -88,49 +77,13 @@ Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
 | TV004 | Vaatimus? | 
 | TV005 | Vaatimus? | 
 
-
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | ET001 | Toimii yleisimmillä Internet-selaimilla | 
 | ET002 | Toimii mobiililaitteilla | 
-| ET003 | HTTPS | 
-
-### Suorituskykyvaatimukset
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-
-### Luotettavuusvaatimukset
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-
-### Tietoturvavaatimukset
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| TT001 | Yhteyden tulee olla salattu | 
-| TT002 | Vaatimus? | 
-| TT003 | Vaatimus? | 
-
-### Käytettävyysvaatimukset
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-
+| ET003 | Salattu HTTPS-yhteys | 
 
 ## Palvelu MockUp-prototyyppi
 
