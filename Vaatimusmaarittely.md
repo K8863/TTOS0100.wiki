@@ -53,15 +53,9 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
 
 ## Asiakaspolku
 
-Opiskelija saa tilaajalta opinnäytetyöaiheen. Opiskelija hyväksyttää aiheen koulutusvastaavalla, joka määrää työlle kaksi ohjaajaa.
+Opiskelijan asiakaspolku. 
 
-Työn valmistuttua opiskelija palauttaa sen arviointipalveluun. Tilaaja, koulutusvastaava, molemmat ohjaajat sekä vertaisarvioija saavat ilmoituksen sähköpostiin ja käyvät arvioimassa työn.
-
-Opiskelija saa sähköpostiin ilmoituksen ja käy lukemassa arvioinnit. Hän tekee työhönsä tarvittavat korjaukset arvioijien kommenttien ja parannusehdotusten pohjalta, ja palauttaa työn päivitetyn version arviointipalveluun.
-
-Tämä kierros käydään läpi niin monta kertaa, kunnes opinnäytetyössä ei ole enää korjattavaa. Työn lopullinen versio arvioidaan ja arviointityökalu laskee sille painotetun keskiarvon. 
-
-![](http://i.imgur.com/nwlZUey.png)
+![](http://i.imgur.com/xJkky8n.png)
 
 ## Yleiset käyttötapaukset
 
