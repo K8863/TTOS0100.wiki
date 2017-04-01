@@ -5,8 +5,7 @@
 
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-ja-profiilikuvaukset)
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
+* [Asiakaspolku](#asiakaspolku)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
@@ -52,7 +51,7 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
 * **Tilaaja**
     * [Profiilikuvaus 5 - Tilaaja Pertti](https://github.com/K8863/TTOS0100/wiki/Profiili-5-Tilaaja)
 
-## Asiakaspolku (Customer Journey)
+## Asiakaspolku
 
 Opiskelija saa tilaajalta opinnäytetyöaiheen. Opiskelija hyväksyttää aiheen koulutusvastaavalla, joka määrää työlle kaksi ohjaajaa.
 
