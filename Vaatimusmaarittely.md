@@ -40,17 +40,17 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
 ![](https://i.imgur.com/CZrwMCS.png)
 
 * **Opiskelijat**, joilla on opinnäytetyön tekeminen edessä tai vaiheessa. Käyttävät palvelua opinnäytetöiden arvioitavaksi palauttamiseen sekä niiden itse- ja vertaisarviointiin.
-    * [Profiilikuvaus - Jarkko](https://github.com/K8863/TTOS0100/wiki/Profiili-1-Opiskelija)
-    * [Profiilikuvaus - Maikku](https://github.com/K8863/TTOS0100/wiki/Profiili-2-Vertainen)
+    * [Profiilikuvaus 1 - Opiskelija Jarkko](https://github.com/K8863/TTOS0100/wiki/Profiili-1-Opiskelija)
+    * [Profiilikuvaus 2 - Vertainen Maikku](https://github.com/K8863/TTOS0100/wiki/Profiili-2-Vertainen)
 
 * **Koulutusvastaava**, joka hyväksyy opinnäytetyön aiheen, määrää työlle ohjaajat ja arvioi työn.
-    * [Profiilikuvaus - Taavetti](https://github.com/K8863/TTOS0100/wiki/Profiili-3-Koulutusvastaava)
+    * [Profiilikuvaus 3 - Koulutusvastaava Taavetti](https://github.com/K8863/TTOS0100/wiki/Profiili-3-Koulutusvastaava)
 
 * **Ohjaajat**, jotka ohjaavat opinnäytetyön etenemistä ja osallistuvat sen arviointiin.
-    * [Profiilikuvaus - Murray](https://github.com/K8863/TTOS0100/wiki/Profiili-4-Ohjaaja)
+    * [Profiilikuvaus 4 - Ohjaaja Murray](https://github.com/K8863/TTOS0100/wiki/Profiili-4-Ohjaaja)
 
 * **Tilaaja**
-    * [Profiilikuvaus - Pertti](https://github.com/K8863/TTOS0100/wiki/Profiili-5-Tilaaja)
+    * [Profiilikuvaus 5 - Tilaaja Pertti](https://github.com/K8863/TTOS0100/wiki/Profiili-5-Tilaaja)
 
 ## Asiakaspolku (Customer Journey)
 
