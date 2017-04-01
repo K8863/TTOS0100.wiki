@@ -71,7 +71,7 @@ Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| TV001 | Vaatimus? | 
+| TV001 | Kielivaihtoehtoina suomi, ruotsi ja englanti | 
 | TV002 | Vaatimus? | 
 | TV003 | Vaatimus? | 
 | TV004 | Vaatimus? | 
