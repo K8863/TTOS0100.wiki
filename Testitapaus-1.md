@@ -15,4 +15,13 @@
 
 * [Käyttötapaus 1 - Sisäänkirjautuminen](https://github.com/K8863/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1-Sis%C3%A4%C3%A4nkirjautuminen)
 * [Ominaisuus 1 - Sisäänkirjautuminen](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-1)
-* Vaatimus TV003 - Palveluun voi kirjautua oppilaitoksen tunnuksilla
+* Vaatimus: TV003 - Palveluun voi kirjautua oppilaitoksen tunnuksilla
+
+### Testiaskeleet
+
+| Askel | Odotettu tulos |
+|:-:|:-:|
+| Syötetään käyttäjätunnus | |
+| Painetaan "Kirjaudu sisään" -painiketta | Palvelu pyytää salasanaa |
+| Syötetään salasana | |
+| Painetaan "Kirjaudu sisään" -painiketta | Palveluun kirjautuminen onnistuu ja pääsivu avautuu |
