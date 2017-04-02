@@ -59,7 +59,7 @@ Opiskelijan asiakaspolku.
 
 ## Yleiset käyttötapaukset
 
-Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
+[Käyttötapaus 1 - Arviointi](https://github.com/K8863/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1-Arviointi)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset
 
