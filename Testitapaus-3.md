@@ -44,5 +44,5 @@
 ### Onnistumiskriteerit
 
 * PASS: arviointi tallennettiin palveluun
-* PASS: tallentaminen kesti alle 10 sekuntia
+* PASS: tallentaminen kesti enintään 10 sekuntia
 * PASS: opiskelija sai siitä tiedon sähköpostilla
