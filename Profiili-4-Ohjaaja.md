@@ -2,8 +2,12 @@
 
 ![](https://media.timeout.com/images/132327/617/347/image.jpg)
 
-Murray on 33-vuotias tietotekniikan opettaja. 
+Murray on 33-vuotias tietotekniikan opettaja. Hän on kova Harry Potter -fani ja harrastaa larppausta.
 
 ### Sidosryhmä
 
 Opinnäytetyön ohjaaja.
+
+### Välineet
+
+Oppilaitoksen tietokoneet, kotona hieman hifimpi setuppi omien Potter-fanivideoiden tuottamiseen.
