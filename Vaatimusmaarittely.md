@@ -10,7 +10,7 @@
 * [Yleiset käyttötapaukset](#yleiset-k%C3%A4ytt%C3%B6tapaukset)
 * [Yleiset toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset)
-* [Palvelu MockUp]()
+* [Prototyyppi](#prototyyppi)
 * [Ominaisuudet](#ominaisuudet)
 * [Testitapaukset](#testitapaukset)
 * [Lähteet](#l%C3%A4hteet)
@@ -101,9 +101,9 @@ Opiskelija Jarkon asiakaspolku.
 | SK001 | Ruuhkanhallinta | 
 | SK002 | Arvion tallentaminen saa kestää enintään 10 sekuntia | 
 
-## Palvelu MockUp-prototyyppi
+## Prototyyppi
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+[Palvelun prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9OYU9GcW9Ca2I5ME9vdHJzOWREMkFoblVjUHRPMjVuaA==)
 
 ## Ominaisuudet
 
