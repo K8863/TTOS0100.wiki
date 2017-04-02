@@ -107,11 +107,11 @@ Opiskelija Jarkon asiakaspolku.
 
 ## Ominaisuudet
 
-| Ominaisuus | Prioriteetti | Muuta |
+| Ominaisuus | Prioriteetti |
 | :-: | :-: | :-: |
-| [Ominaisuus 1 - Sisäänkirjautuminen](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-1) | | |
-| [Ominaisuus 2 - Arviointi](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-2) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Ominaisuus 1 - Sisäänkirjautuminen](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-1) | |
+| [Ominaisuus 2 - Arviointi](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-2) | |
+| [Ominaisuus 3 - Opinnäytetyön lisääminen](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-3) | |
 
 ## Testitapaukset
 
