@@ -1,5 +1,7 @@
 # Arviointi
 
+![](http://i.imgur.com/RDes6uS.png)
+
 ## Kuvaus
 
 Arvioija arvioi opiskelijan opinnäytetyön.
