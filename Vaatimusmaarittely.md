@@ -92,13 +92,13 @@ Opiskelija Jarkon asiakaspolku.
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | TT001 | Käyttää salattua HTTPS-yhteyttä | 
-| TT002 | ? | 
+| TT002 | Käyttäjätietoja pystyy muuttamaan ainoastaan oppilaitoksen sisäverkossa | 
 
 ### Suorituskykyvaatimukset
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| SK001 | ? | 
+| SK001 | Ruuhkanhallinta | 
 | SK002 | ? | 
 
 ## Palvelu MockUp-prototyyppi
