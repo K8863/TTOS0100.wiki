@@ -46,6 +46,7 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
 
 * **Ohjaajat**, jotka ohjaavat opinnäytetyön etenemistä ja osallistuvat sen arviointiin.
     * [Profiilikuvaus 4 - Ohjaaja 1 Mauri](https://github.com/K8863/TTOS0100/wiki/Profiili-4-Ohjaaja-1)
+    * [Profiilikuvaus 5 - Ohjaaja 2 Ari](https://github.com/K8863/TTOS0100/wiki/Profiili-5-Ohjaaja-2)
 
 * **Tilaaja**
     * [Profiilikuvaus 6 - Tilaaja Pertti](https://github.com/K8863/TTOS0100/wiki/Profiili-6-Tilaaja)
