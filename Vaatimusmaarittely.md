@@ -13,7 +13,6 @@
 * [Prototyyppi](#prototyyppi)
 * [Ominaisuudet](#ominaisuudet)
 * [Testitapaukset](#testitapaukset)
-* [Lähteet](#l%C3%A4hteet)
 
 ## Johdatus
 
@@ -107,11 +106,9 @@ Opiskelija Jarkon asiakaspolku.
 
 ## Ominaisuudet
 
-| Ominaisuus | Prioriteetti |
-| :-: | :-: |
-| [Ominaisuus 1 - Sisäänkirjautuminen](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-1) | |
-| [Ominaisuus 2 - Arviointi](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-2) | |
-| [Ominaisuus 3 - Opinnäytetyön lisääminen](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-3) | |
+* [Ominaisuus 1 - Sisäänkirjautuminen](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-1)
+* [Ominaisuus 2 - Arviointi](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-2)
+* [Ominaisuus 3 - Opinnäytetyön lisääminen](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-3)
 
 ## Testitapaukset
 
@@ -122,10 +119,3 @@ Opiskelija Jarkon asiakaspolku.
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-## Lähteet
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely | https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely | 
-
