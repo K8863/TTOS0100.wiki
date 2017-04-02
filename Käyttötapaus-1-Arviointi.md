@@ -8,10 +8,12 @@ Arvioija arvioi opiskelijan opinnäytetyön.
 
 ## Vaiheet
 
-1. Arvioija avaa palvelun
-2. Kirjautuu sisään
-3. Valitsee opinnäytetyön
-4. Lukee sen
-5. Arvioi sen
-6. Tallentaa arvion
-7. Poistuu palvelusta
+1. Opiskelija palauttaa opinnäytetyönsä palveluun
+2. Arvioija saa siitä sähköpostiin ilmoituksen
+3. Hän avaa palvelun
+4. Kirjautuu sisään
+5. Valitsee opinnäytetyön
+6. Lukee sen
+7. Arvioi sen
+8. Tallentaa arvionsa
+9. Opiskelija saa arviosta ilmoituksen sähköpostiin
