@@ -92,6 +92,7 @@ Opiskelija Jarkon asiakaspolku.
 |:-:|:-:|
 | TT001 | Käyttää salattua HTTPS-yhteyttä | 
 | TT002 | Käyttäjätietoja pystyy muuttamaan ainoastaan oppilaitoksen sisäverkossa | 
+| TT003 | Palvelusta pystyy kirjautumaan ulos |
 
 ### Suorituskykyvaatimukset
 
