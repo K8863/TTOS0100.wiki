@@ -65,11 +65,12 @@ Opiskelijan asiakaspolku.
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| TV001 | Kielivaihtoehtoina suomi, ruotsi ja englanti | 
-| TV002 | Vaatimus? | 
-| TV003 | Vaatimus? | 
+| TV001 | Palvelu lähettää arvioijille automaattisesti sähköposti-ilmoituksen, kun opinnäytetyö on arvioitavissa | 
+| TV002 | Palvelu lähettää osapuolille automaattisesti sähköposti-ilmoituksen, kun opinnäytetyöstä on saatavilla arvioita | 
+| TV003 | Palveluun voi kirjautua oppilaitoksen tunnuksilla | 
 | TV004 | Vaatimus? | 
 | TV005 | Vaatimus? | 
+| TV001 | Kielivaihtoehtoina suomi, ruotsi ja englanti | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
