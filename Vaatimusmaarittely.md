@@ -69,13 +69,13 @@ Opiskelija Jarkon asiakaspolku.
 | TV001 | Palvelu lähettää arvioijille automaattisesti sähköposti-ilmoituksen, kun opinnäytetyö on arvioitavissa | 
 | TV002 | Palvelu lähettää osapuolille automaattisesti sähköposti-ilmoituksen, kun opinnäytetyöstä on saatavilla arvioita | 
 | TV003 | Palveluun voi kirjautua oppilaitoksen tunnuksilla | 
-| TV004 |  | 
+| TV004 | Käyttäjä kirjataan ulos palvelusta tunnin epäaktiivisuuden jälkeen | 
 | TV005 | Arvioita eivät voi lukea ulkopuoliset | 
 | TV006 | Opinnäytetyön arvioijia pitää pystyä muuttamaan, jos ne vaihtuvat | 
 | TV007 | Opinnäytetyö pitää pystyä lataamaan palveluun | 
 | TV008 | Opinnäytetyö pitää olla luettavissa palvelussa | 
 | TV009 | Opinnäytetyö pitää pystyä poistamaan järjestelmästä | 
-| TV010 | Arviot ovat näkyvillä palvelussa | 
+| TV010 | Arviot ovat näkyvillä palvelussa asianomaisille | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
