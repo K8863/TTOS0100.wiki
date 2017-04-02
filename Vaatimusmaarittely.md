@@ -27,7 +27,7 @@ Karo Saharinen.
 
 ### Vaatimusmäärittelyn toimittaja
 
-Ensimmäisen vuoden ohjelmistotekniikkaopiskelija Niia Neuvonen, K8863.
+Ensimmäisen vuoden ohjelmistotekniikan opiskelija Niia Neuvonen, K8863.
 
 ## Asiakastarina
 
