@@ -122,3 +122,4 @@ Opiskelija Jarkon asiakaspolku.
 * [Testitapaus 2 - Opinnäytetyön lähetys](https://github.com/K8863/TTOS0100/wiki/Testitapaus-2)
 * [Testitapaus 3 - Opinnäytetyön arviointi](https://github.com/K8863/TTOS0100/wiki/Testitapaus-3)
 * [Testitapaus 4 - Uloskirjautuminen](https://github.com/K8863/TTOS0100/wiki/Testitapaus-4)
+* [Testitapaus 5 - Kielenvaihto](https://github.com/K8863/TTOS0100/wiki/Testitapaus-5)
