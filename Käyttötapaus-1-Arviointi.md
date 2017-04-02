@@ -1,4 +1,4 @@
-# Käyttötapaus 1 - Arviointi
+# Arviointi
 
 ## Kuvaus
 
