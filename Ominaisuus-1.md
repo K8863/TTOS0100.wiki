@@ -17,9 +17,10 @@ Arvioija kirjautuu sisään palveluun arvioidakseen opinnäytetyön.
 | ET005 | Toimii LabraNetin ulkopuolella | 
 | TT001 | Käyttää salattua HTTPS-yhteyttä | 
 
-### Ominaisuuteen liittyvät käyttötapaukset
+### Ominaisuuteen liittyvät käyttö- ja testitapaukset
 
 * [Käyttötapaus 1 - Sisäänkirjautuminen](https://github.com/K8863/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1-Sis%C3%A4%C3%A4nkirjautuminen)
+* [Testitapaus 1 - Palveluun kirjautuminen](https://github.com/K8863/TTOS0100/wiki/Testitapaus-1)
 
 ### Prototyyppi
 
