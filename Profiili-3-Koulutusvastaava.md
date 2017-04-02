@@ -7,6 +7,3 @@ Taavetti on 41-vuotias ohjelmistotekniikan opettaja ja koulutusvastaava.
 ### Sidosryhmä
 
 Koulutusvastaava
-
-### Välineet
-
