@@ -9,10 +9,9 @@
 * [Asiakaspolku](#asiakaspolku)
 * [Yleiset käyttötapaukset](#yleiset-k%C3%A4ytt%C3%B6tapaukset)
 * [Yleiset toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset)
-* [Yleiset ei-toiminnalliset vaatimukset]()
+* [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset)
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
