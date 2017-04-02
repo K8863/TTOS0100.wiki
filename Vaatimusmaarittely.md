@@ -48,7 +48,7 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
     * [Profiilikuvaus 4 - Ohjaaja Mauri](https://github.com/K8863/TTOS0100/wiki/Profiili-4-Ohjaaja)
 
 * **Tilaaja**
-    * [Profiilikuvaus 5 - Tilaaja Pertti](https://github.com/K8863/TTOS0100/wiki/Profiili-5-Tilaaja)
+    * [Profiilikuvaus 6 - Tilaaja Pertti](https://github.com/K8863/TTOS0100/wiki/Profiili-6-Tilaaja)
 
 ## Asiakaspolku
 
