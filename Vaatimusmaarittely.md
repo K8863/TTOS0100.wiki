@@ -70,7 +70,6 @@ Opiskelijan asiakaspolku.
 | TV003 | Palveluun voi kirjautua oppilaitoksen tunnuksilla | 
 | TV004 | Vaatimus? | 
 | TV005 | Vaatimus? | 
-| TV001 | Kielivaihtoehtoina suomi, ruotsi ja englanti | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
@@ -78,7 +77,9 @@ Opiskelijan asiakaspolku.
 |:-:|:-:|
 | ET001 | Toimii yleisimmillä Internet-selaimilla | 
 | ET002 | Toimii mobiililaitteilla | 
-| ET003 | Salattu HTTPS-yhteys | 
+| ET003 | Palvelu on saatavilla suomeksi, ruotsiksi ja englanniksi | 
+| ET004 | Yksinkertainen ja helppokäyttöinen käyttöliittymä | 
+| ET005 | Käyttää salattua HTTPS-yhteyttä | 
 
 ## Palvelu MockUp-prototyyppi
 
