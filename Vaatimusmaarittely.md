@@ -110,6 +110,8 @@ Opiskelija Jarkon asiakaspolku.
 
 * [Palvelun prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9OYU9GcW9Ca2I5ME9vdHJzOWREMkFoblVjUHRPMjVuaA==)
 
+![](http://i.imgur.com/xKPN6nN.png)
+
 ## Ominaisuudet
 
 * [Ominaisuus 1 - Sisäänkirjautuminen](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-1)
