@@ -13,7 +13,7 @@
 * [Palvelu MockUp]()
 * [Ominaisuudet](#ominaisuudet)
 * [Testitapaukset](#testitapaukset)
-* [Lähteet]()
+* [Lähteet](#l%C3%A4hteet)
 
 ## Johdatus
 
