@@ -4,10 +4,10 @@
 
 Ari on 34-vuotias liikunnanopettaja. Hän on melko rento kaveri. Ari harrastaa freestyle-räppäystä ja koripalloa.
 
-Sidosryhmä
+### Sidosryhmä
 
 Opinnäytetyön ohjaaja 2.
 
-Välineet
+### Välineet
 
 Oppilaitoksen tietokoneet, kotona läppäri.
