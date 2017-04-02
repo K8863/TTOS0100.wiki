@@ -7,6 +7,7 @@
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-ja-profiilikuvaukset)
 * [Asiakaspolku](#asiakaspolku)
+* [Tarttumapintakaavio](#tarttumapintakaavio)
 * [Yleiset käyttötapaukset](#yleiset-k%C3%A4ytt%C3%B6tapaukset)
 * [Toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset)
 * [Ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset)
@@ -55,6 +56,10 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
 Opiskelija Jarkon asiakaspolku. 
 
 ![](http://i.imgur.com/xJkky8n.png)
+
+## Tarttumapintakaavio
+
+![](http://i.imgur.com/sVRphee.png)
 
 ## Yleiset käyttötapaukset
 
