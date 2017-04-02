@@ -69,6 +69,13 @@ Opiskelija Jarkon asiakaspolku.
 | TV001 | Palvelu lähettää arvioijille automaattisesti sähköposti-ilmoituksen, kun opinnäytetyö on arvioitavissa | 
 | TV002 | Palvelu lähettää osapuolille automaattisesti sähköposti-ilmoituksen, kun opinnäytetyöstä on saatavilla arvioita | 
 | TV003 | Palveluun voi kirjautua oppilaitoksen tunnuksilla | 
+| TV004 | Opinnäytetyö pitää pystyä poistamaan järjestelmästä | 
+| TV005 | Arvioita eivät voi lukea ulkopuoliset | 
+| TV006 | ? | 
+| TV007 | ? | 
+| TV008 | ? | 
+| TV009 | ? | 
+| TV010 | ? | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
@@ -78,7 +85,21 @@ Opiskelija Jarkon asiakaspolku.
 | ET002 | Toimii mobiililaitteilla | 
 | ET003 | Palvelu on saatavilla suomeksi, ruotsiksi ja englanniksi | 
 | ET004 | Yksinkertainen ja helppokäyttöinen käyttöliittymä | 
-| ET005 | Käyttää salattua HTTPS-yhteyttä | 
+| ET005 | ? | 
+
+### Tietoturvavaatimukset
+
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| TT001 | Käyttää salattua HTTPS-yhteyttä | 
+| TT002 | ? | 
+
+### Suorituskykyvaatimukset
+
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| SK001 | ? | 
+| SK002 | ? | 
 
 ## Palvelu MockUp-prototyyppi
 
