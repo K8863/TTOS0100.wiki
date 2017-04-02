@@ -103,7 +103,7 @@ Opiskelija Jarkon asiakaspolku.
 
 ## Prototyyppi
 
-[Palvelun prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9OYU9GcW9Ca2I5ME9vdHJzOWREMkFoblVjUHRPMjVuaA==)
+* [Palvelun prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9OYU9GcW9Ca2I5ME9vdHJzOWREMkFoblVjUHRPMjVuaA==)
 
 ## Ominaisuudet
 
