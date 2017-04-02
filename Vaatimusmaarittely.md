@@ -59,7 +59,7 @@ Opiskelija Jarkon asiakaspolku.
 
 ## Yleiset käyttötapaukset
 
-[Käyttötapaus 1 - Arviointi](https://github.com/K8863/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1-Arviointi)
+[Käyttötapaus 2 - Arviointi](https://github.com/K8863/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-2-Arviointi)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset
 
