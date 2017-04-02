@@ -112,10 +112,4 @@ Opiskelija Jarkon asiakaspolku.
 
 ## Testitapaukset
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+* [Testitapaus 1 - Palveluun kirjautuminen](https://github.com/K8863/TTOS0100/wiki/Testitapaus-1)
