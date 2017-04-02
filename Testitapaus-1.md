@@ -1,6 +1,6 @@
 # Palveluun kirjautuminen
 
-### Tunnus: TC001
+## Tunnus: TC001
 
 * Suunnittelija: Niia Neuvonen
 * Hyväksyjä: Niia Neuvonen
@@ -17,6 +17,12 @@
 * [Ominaisuus 1 - Sisäänkirjautuminen](https://github.com/K8863/TTOS0100/wiki/Ominaisuus-1)
 * Vaatimus: TV003 - Palveluun voi kirjautua oppilaitoksen tunnuksilla
 
+## Testi
+
+### Alkutilanne
+
+* Palvelun kirjautumissivu on saatavilla
+
 ### Testiaskeleet
 
 | Askel | Odotettu tulos |
@@ -25,3 +31,12 @@
 | Painetaan "Kirjaudu sisään" -painiketta | Palvelu pyytää salasanaa |
 | Syötetään salasana | |
 | Painetaan "Kirjaudu sisään" -painiketta | Palveluun kirjautuminen onnistuu ja pääsivu avautuu |
+
+### Lopputilanne
+
+* Palveluun on kirjauduttu oikealla käyttäjätunnuksella ja salasanalla
+
+### Onnistumiskriteerit
+
+* PASS: palveluun on kirjauduttu sisään
+* PASS: palvelu ei sallinut sisäänkirjautumista virheellisillä tunnuksilla
