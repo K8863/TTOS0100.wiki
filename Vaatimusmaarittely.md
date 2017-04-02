@@ -69,13 +69,13 @@ Opiskelija Jarkon asiakaspolku.
 | TV001 | Palvelu lähettää arvioijille automaattisesti sähköposti-ilmoituksen, kun opinnäytetyö on arvioitavissa | 
 | TV002 | Palvelu lähettää osapuolille automaattisesti sähköposti-ilmoituksen, kun opinnäytetyöstä on saatavilla arvioita | 
 | TV003 | Palveluun voi kirjautua oppilaitoksen tunnuksilla | 
-| TV004 | Opinnäytetyö pitää pystyä poistamaan järjestelmästä | 
+| TV004 |  | 
 | TV005 | Arvioita eivät voi lukea ulkopuoliset | 
-| TV006 | ? | 
-| TV007 | ? | 
-| TV008 | ? | 
-| TV009 | ? | 
-| TV010 | ? | 
+| TV006 | Opinnäytetyön arvioijia pitää pystyä muuttamaan, jos ne vaihtuvat | 
+| TV007 | Opinnäytetyö pitää pystyä lataamaan palveluun | 
+| TV008 | Opinnäytetyö pitää olla luettavissa palvelussa | 
+| TV009 | Opinnäytetyö pitää pystyä poistamaan järjestelmästä | 
+| TV010 | Arviot ovat näkyvillä palvelussa | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
@@ -85,7 +85,7 @@ Opiskelija Jarkon asiakaspolku.
 | ET002 | Toimii mobiililaitteilla | 
 | ET003 | Palvelu on saatavilla suomeksi, ruotsiksi ja englanniksi | 
 | ET004 | Yksinkertainen ja helppokäyttöinen käyttöliittymä | 
-| ET005 | ? | 
+| ET005 | Toimii LabraNetin ulkopuolella | 
 
 ### Tietoturvavaatimukset
 
@@ -99,7 +99,7 @@ Opiskelija Jarkon asiakaspolku.
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | SK001 | Ruuhkanhallinta | 
-| SK002 | ? | 
+| SK002 | Arvion tallentaminen saa kestää enintään 10 sekuntia | 
 
 ## Palvelu MockUp-prototyyppi
 
