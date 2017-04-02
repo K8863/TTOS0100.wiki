@@ -1,6 +1,6 @@
 # Sisäänkirjautuminen
 
-![](http://i.imgur.com/RDes6uS.png)
+![](http://i.imgur.com/bguzlhQ.png)
 
 ## Kuvaus
 
