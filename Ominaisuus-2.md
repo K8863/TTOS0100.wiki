@@ -20,4 +20,4 @@ Arvioija arvioi opinnäytetyön.
 
 * [Palvelun prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9OYU9GcW9Ca2I5ME9vdHJzOWREMkFoblVjUHRPMjVuaA==)
 
-![](http://i.imgur.com/ZJWOqzY.png)
+![](http://i.imgur.com/xEQmImS.png)
