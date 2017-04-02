@@ -53,7 +53,7 @@ Opiskelija palauttaa vastavalmistuneen opinnäytetyönsä arviointisovellukseen.
 
 ## Asiakaspolku
 
-Opiskelijan asiakaspolku. 
+Opiskelija Jarkon asiakaspolku. 
 
 ![](http://i.imgur.com/xJkky8n.png)
 
