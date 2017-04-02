@@ -11,8 +11,8 @@
 * [Yleiset toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset)
 * [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Testaus ja laadunvarmistus]()
+* [Ominaisuudet](#ominaisuudet)
+* [Testitapaukset](#testitapaukset)
 * [Lähteet]()
 
 ## Johdatus
